@@ -1,1 +1,7 @@
-Welcome to the website wiki!
+# 中電會網站維護指引
+
+<https://scaict.org>
+
+* 如何編輯網站資料?
+* 如何新增公告/活動?
+* 為甚麼我的資料沒有更新到網頁中?
